@@ -9,3 +9,9 @@ updates:
       prefix: "deps"
     labels:
       - "dependencies"
+    # pymupdf stays <2.0: 2.x pulls numpy, onnxruntime, pymupdf-layout and a
+    # growing transitive tree (networkx broke the pinned bootstrap install).
+    # Re-locking to 2.x is a deliberate product decision, not a routine bump.
+    ignore:
+      - dependency-name: "pymupdf"
+        versions: [">=2.0", "<3.0"]
