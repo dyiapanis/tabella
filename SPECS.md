@@ -82,7 +82,7 @@ Tool: `doc_edit_pdf(path, page, instruction, output_path)`
 - `weasyprint` — PDF generation (HTML/CSS → PDF)
 - `odfpy` — ODT/ODS/ODP creation
 - `Pillow` — Image processing (transitive dep)
-- `lxml` — XML processing (transitive dep)
+- `lxml` — XML processing (direct security floor; also a transitive dep)
 
 ### Convert module
 - `pandoc` (system) — format conversion
